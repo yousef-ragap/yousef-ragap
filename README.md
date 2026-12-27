@@ -9,20 +9,48 @@ I build clean, responsive websites with HTML, CSS and JavaScript, and I am learn
 
 ## Projects
 
-| Project | What it is | Live |
-| --- | --- | --- |
-| [Portfolio](https://github.com/yousef-ragap/portfolio) | My personal portfolio site, built with HTML and CSS | <a href="https://yousef-ragap.github.io/portfolio/"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Portfolio live site"></a> |
-| [Portfolio (new design)](https://github.com/yousef-ragap/yousef-ragap.github.io) | Redesigned personal portfolio with a motion-led hero and project showcase | <a href="https://yousef-ragap.github.io/"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit new portfolio live site"></a> |
-| [Nawa](https://github.com/yousef-ragap/nawa-coffee-menu) | Arabic (RTL) coffee shop menu site | <a href="https://yousef-ragap.github.io/nawa-coffee-menu/"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Nawa live site"></a> |
-| [Aurelia Medical Center](https://github.com/yousef-ragap/Aurelia-hospital) | Demo hospital website in Arabic and English | <a href="https://yousef-ragap.github.io/Aurelia-hospital/"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Aurelia Medical Center live site"></a> |
-| DOJO STORE | Karate apparel storefront with online orders | <a href="https://dojo-store.vercel.app"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit DOJO STORE live site"></a> |
+<p align="center">
+  <a href="https://yousef-ragap.github.io/portfolio/"><img src="https://raw.githubusercontent.com/yousef-ragap/portfolio/main/screenshots/desktop.png" width="600" alt="Portfolio site"></a>
+</p>
+
+<h3 align="center"><a href="https://yousef-ragap.github.io/portfolio/">Portfolio</a></h3>
+
+<p align="center">My personal portfolio: services, selected work and a contact form.<br>
+<a href="https://yousef-ragap.github.io/portfolio/">Live site &rarr;</a></p>
+
+<p align="center">
+  <a href="https://yousef-ragap.github.io/nawa-coffee-menu/"><img src="https://raw.githubusercontent.com/yousef-ragap/nawa-coffee-menu/main/screenshots/desktop.png" width="600" alt="Nawa coffee menu site"></a>
+</p>
+
+<h3 align="center"><a href="https://yousef-ragap.github.io/nawa-coffee-menu/">Nawa</a></h3>
+
+<p align="center">Arabic-first (RTL) coffee shop menu site.<br>
+<a href="https://yousef-ragap.github.io/nawa-coffee-menu/">Live site &rarr;</a></p>
+
+<p align="center">
+  <a href="https://yousef-ragap.github.io/Aurelia-hospital/"><img src="https://raw.githubusercontent.com/yousef-ragap/Aurelia-hospital/main/screenshots/desktop.png" width="600" alt="Aurelia Medical Center site"></a>
+</p>
+
+<h3 align="center"><a href="https://yousef-ragap.github.io/Aurelia-hospital/">Aurelia Medical Center</a></h3>
+
+<p align="center">Demo hospital site in Arabic and English, with department search and doctor profiles.<br>
+<a href="https://yousef-ragap.github.io/Aurelia-hospital/">Live site &rarr;</a></p>
+
+<p align="center">
+  <a href="https://dojo-store.vercel.app"><img src="https://dojo-store.vercel.app/images/og.jpg" width="600" alt="DOJO STORE"></a>
+</p>
+
+<h3 align="center"><a href="https://dojo-store.vercel.app">DOJO STORE</a></h3>
+
+<p align="center">Karate and sports apparel storefront with online orders.<br>
+<a href="https://dojo-store.vercel.app">Live site &rarr;</a></p>
 
 ## Skills
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 Currently learning React.
 
