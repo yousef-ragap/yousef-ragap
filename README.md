@@ -1,28 +1,33 @@
-<img src="https://github.com/user-attachments/assets/a7fcfc0c-852b-4c58-9ecb-a1e5f45990a1" align="right" width="120" alt="image" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a7fcfc0c-852b-4c58-9ecb-a1e5f45990a1" width="140" alt="Youssef Ragab">
+</p>
 
-# Hi There, I'm Youssef<br>Ragab <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="waving hand" />
+<h1 align="center">Youssef Ragab</h1>
+<p align="center">Front-end developer in Cairo, Egypt</p>
 
-I'm a software developer with a strong passion for creating visually appealing and user-friendly websites.
+I build clean, responsive websites with HTML, CSS and JavaScript, and I am learning React. I also study law at Tanta University.
 
-- 👨‍💻 I’m currently working on web development technologies like JavaScript & React.
+## Projects
 
-- 📚 I’m currently learning about Frontend and Backend technologies.
+| Project | What it is | Live |
+| --- | --- | --- |
+| [Portfolio](https://github.com/yousef-ragap/portfolio) | My personal portfolio site, built with HTML and CSS | [yousef-ragap.github.io/portfolio](https://yousef-ragap.github.io/portfolio/) |
+| [Nawa](https://github.com/yousef-ragap/nawa-coffee-menu) | Arabic (RTL) coffee shop menu site | [nawa-coffee-menu](https://yousef-ragap.github.io/nawa-coffee-menu/) |
+| [Aurelia Medical Center](https://github.com/yousef-ragap/Aurelia-hospital) | Demo hospital website in Arabic and English | [Aurelia-hospital](https://yousef-ragap.github.io/Aurelia-hospital/) |
+| [DOJO STORE](https://github.com/yousef-ragap/dojo-store) | Karate apparel storefront with online orders | [dojo-store.vercel.app](https://dojo-store.vercel.app/) |
 
-- 🎯 Future Goals: Learn more web technologies - Create awesome websites.
+## Skills
 
-- 📫 Social links
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-ragab-209738451)
+Currently learning React.
 
-### 🛠 Technologies that I work with
+## Links
 
-![HTML5](https://img.shields.io/badge/-HTML5-000000?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS-000000?style=flat&logo=css)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-000000?style=flat&logo=typescript)
-![React](https://img.shields.io/badge/-React-000000?style=flat&logo=react)
-![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=python)
+- Portfolio: https://yousef-ragap.github.io/portfolio/
+- LinkedIn: https://www.linkedin.com/in/yousef-ragab-209738451
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yousef-ragap&layout=compact&cache_bust=1)](https://github.com/yousef-ragap)
-
-![Profile Views](https://komarev.com/ghpvc/?username=yousef-ragap&style=for-the-badge)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yousef-ragap&layout=compact)](https://github.com/yousef-ragap)
