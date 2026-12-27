@@ -9,11 +9,17 @@ I build clean, responsive websites with HTML, CSS and JavaScript, and I am learn
 
 ## Projects
 
+<p align="center"><a href="https://yousef-ragap.github.io/"><img src="portfolio-new.png" width="600" alt="New portfolio site"></a></p>
+
+<h3 align="center"><a href="https://yousef-ragap.github.io/">Portfolio (new design)</a></h3>
+
+<p align="center">My new portfolio, with a dark hero and selected projects.<br><a href="https://yousef-ragap.github.io/">Live site &rarr;</a></p>
+
 <p align="center">
   <a href="https://yousef-ragap.github.io/portfolio/"><img src="https://raw.githubusercontent.com/yousef-ragap/portfolio/main/screenshots/desktop.png" width="600" alt="Portfolio site"></a>
 </p>
 
-<h3 align="center"><a href="https://yousef-ragap.github.io/portfolio/">Portfolio</a></h3>
+<h3 align="center"><a href="https://yousef-ragap.github.io/portfolio/">Portfolio (old design)</a></h3>
 
 <p align="center">My personal portfolio: services, selected work and a contact form.<br>
 <a href="https://yousef-ragap.github.io/portfolio/">Live site &rarr;</a></p>
