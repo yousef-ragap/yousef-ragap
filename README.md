@@ -4,7 +4,7 @@
 
 <h1 align="center">Youssef Ragab</h1>
 <p align="center">Front-end developer in Cairo, Egypt</p>
-
+<p align="center"><img src="https://komarev.com/ghpvc/?username=yousef-ragap&style=flat-square&color=0e75b6" alt="Profile views" /></p>
 I build clean, responsive websites with HTML, CSS and JavaScript, and I am learning React. I also study law at Tanta University.
 
 ## Projects
@@ -29,3 +29,5 @@ Currently learning React.
 
 - Portfolio: https://yousef-ragap.github.io/portfolio/
 - LinkedIn: https://www.linkedin.com/in/yousef-ragab-209738451
+
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=yousef-ragap&layout=compact&langs_count=6&stats_format=percentages)](https://github.com/yousef-ragap)
