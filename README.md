@@ -29,5 +29,3 @@ Currently learning React.
 
 - Portfolio: https://yousef-ragap.github.io/portfolio/
 - LinkedIn: https://www.linkedin.com/in/yousef-ragab-209738451
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yousef-ragap&layout=compact)](https://github.com/yousef-ragap)
