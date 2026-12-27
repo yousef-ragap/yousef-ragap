@@ -15,7 +15,7 @@ I build clean, responsive websites with HTML, CSS and JavaScript, and I am learn
 | [Portfolio (new design)](https://github.com/yousef-ragap/yousef-ragap.github.io) | Redesigned personal portfolio with a motion-led hero and project showcase | <a href="https://yousef-ragap.github.io/"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit new portfolio live site"></a> |
 | [Nawa](https://github.com/yousef-ragap/nawa-coffee-menu) | Arabic (RTL) coffee shop menu site | <a href="https://yousef-ragap.github.io/nawa-coffee-menu/"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Nawa live site"></a> |
 | [Aurelia Medical Center](https://github.com/yousef-ragap/Aurelia-hospital) | Demo hospital website in Arabic and English | <a href="https://yousef-ragap.github.io/Aurelia-hospital/"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit Aurelia Medical Center live site"></a> |
-| [DOJO STORE](https://github.com/yousef-ragap/dojo-store) | Karate apparel storefront with online orders | <a href="https://dojo-store.vercel.app"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit DOJO STORE live site"></a> |
+| DOJO STORE | Karate apparel storefront with online orders | <a href="https://dojo-store.vercel.app"><img src="https://img.shields.io/badge/Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Visit DOJO STORE live site"></a> |
 
 ## Skills
 
