@@ -32,7 +32,7 @@ Currently learning React.
 <a href="https://github.com/yousef-ragap"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub profile"></a>
 <a href="https://yousef-ragap.github.io/"><img src="https://img.shields.io/badge/New%20Portfolio-Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="New portfolio"></a>
 <a href="https://yousef-ragap.github.io/portfolio/"><img src="https://img.shields.io/badge/Old%20Portfolio-Visit-0e75b6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Old portfolio"></a><br />
-<a href="https://www.linkedin.com/in/yousef-ragab-209738451"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/youssef-ragab-209738451"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/youssef_mohed_ragap/"><img src="https://img.shields.io/badge/Instagram-Profile-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a><br />
 <a href="https://www.facebook.com/share/1GByeci7Kv/"><img src="https://img.shields.io/badge/Facebook-Profile-0866FF?style=flat-square&amp;logo=facebook&amp;logoColor=white" alt="Facebook"></a>
 
